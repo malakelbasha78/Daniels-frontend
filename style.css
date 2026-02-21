@@ -1,0 +1,320 @@
+
+/* home */
+
+/* home */
+:root{
+   --bs-primary-rgb: #343434;
+   --padding-lg: 100px 0;
+   --padding-md: 50px 0;
+}
+    
+    
+
+
+
+h1,h2,h3,h4,h5,h6{
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+    font-family: "Nunito Sans", sans-serif;
+}
+
+#home{
+      background-image: url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 1
+    
+}
+#home h1::after{
+    content: "";
+    animation-name: typing ;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes typing {
+    0%{
+        content:"D |";
+    }
+    4%{
+        content:"De |";
+    }
+    8%{
+        content:"Dev |";
+    }
+    12%{
+        content:"Deve |";
+    }
+    16%{
+        content:"Devel |";
+    }
+    20%{
+        content:"Develo |";
+    }
+    24%{
+        content:" Develop |";
+    }
+    28%{
+        content:"Develope |";
+    }
+    32%{
+        content:"Developer |";
+    }
+    54%{
+        content:"Develope |";
+    }
+    58%{
+        content:"Develop |";
+    }
+    62%{
+        content:"Develo |";
+    }
+    66%{
+        content:"Devel |";
+    }
+    68%{
+        content:"Deve |";
+    }
+    72%{
+        content:"Dev |";
+    }
+    76%{
+        content:"De |";
+    }
+    84%{
+        content:"D |";
+    }
+    86%{
+        content:"D |";
+    }
+    90%{
+        content:"De |";
+    }
+    94%{
+        content:"Des |";
+    }
+    98%{
+        content:"Desi |";
+    }
+    100%{
+        content:"Desig |";
+    }
+    98%{
+        content:"Design |";
+    }
+    98%{
+        content:"Designe |";
+    }
+    98%{
+        content:"Designer |";
+    }
+    98%{
+        content:"Designe |";
+    }
+    98%{
+        content:"Design |";
+    }
+    98%{
+        content:"Desig |";
+    }
+    98%{
+        content:"Desi |";
+    }
+    98%{
+        content:"Des |";
+    }
+    98%{
+        content:"De |";
+    }
+    98%{
+        content:"D |";
+    }
+    98%{
+        content:"L |";
+    }
+    98%{
+        content:"La |";
+    }
+    98%{
+        content:"Lar |";
+    }
+    98%{
+        content:"Larr |";
+    }
+    98%{
+        content:"Larry |";
+    }
+    98%{
+        content:"Larry  |";
+    }
+    98%{
+        content:"Larry D  |";
+    }
+    98%{
+        content:"Larry Da |";
+    }
+    98%{
+        content:"Larry Dan |";
+    }
+    98%{
+        content:"Larry Dani |";
+    }
+    98%{
+        content:"Larry Danie |";
+    }
+    98%{
+        content:"Larry Daniel |";
+    }
+    98%{
+        content:"Larry Daniels |";
+    }
+}
+
+
+/* about */
+/* Hover for Download CV */
+.custom-download:hover {
+  background-color: white !important;
+  color: black !important;
+  border: 1px solid black !important;
+}
+
+/* Hover for Contact Me */
+.custom-contact:hover {
+  background-color: black !important;
+  color: white !important;
+}
+.about{
+    background-color: #FFFFFF;
+}
+
+
+/* services */
+.section-title {
+  font-size: 36px;
+  font-weight: bold;
+  padding-top: 20px;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.service-box:hover .icon {
+  background-color: black;
+  color: white;
+}
+
+/* works */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.9);
+  opacity: 0;
+  transition: 0.3s;
+}
+.position-relative:hover .overlay {
+  opacity: 1;
+}
+/* clients */
+
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #000;
+}
+/* rate */
+/* team */
+
+.about{
+    background-color: #F7F7F7;
+}
+
+.team-card {
+    overflow: hidden; 
+}
+
+.team-card .social-icons {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.team-card:hover .social-icons {
+    opacity: 1;
+}
+
+.team-card:hover img {
+    opacity: 0.5;
+    transform: scale(1.1); 
+}
+
+.team-card img {
+    transition: transform 0.3s ease, opacity 0.3s ease; 
+}
+
+
+.team-card .social-icons {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.team-card:hover .social-icons {
+    opacity: 1;
+}
+
+.team-card:hover img {
+    opacity: 0.5;
+}
+
+.footer-div{
+    background-color: #5B5B5B;
+}
+
+
+/* contact */
+.icon-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px auto;
+    transition: background-color 0.3s;
+}
+
+.icon-circle:hover {
+    background-color: #000;
+}
+
+.icon-circle i {
+    color: #333;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.icon-circle:hover i {
+    color: #fff;
+}
+
+
